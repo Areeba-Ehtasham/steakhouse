@@ -1,0 +1,814 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    overflow-y: scroll;
+    box-sizing: border-box;
+}
+
+#icon {
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+.p1 {
+    margin-left: 150px;
+    font-size: 8px;
+    display: inline-block;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.con1 {
+    background-color: rgb(253, 250, 250);
+    height: 30px;
+    width: 100%;
+}
+
+.link {
+    font-size: 7px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    color: grey;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.link:hover {
+    color: rgb(10, 10, 240);
+}
+
+.btn1 {
+    background-color: rgb(2, 2, 15);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 6px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.btn1:hover {
+    background-color: rgb(10, 10, 240);
+}
+
+#i1 {
+    margin-left: 250px;
+
+}
+
+.cont2 {
+    background-color: rgb(131, 108, 78);
+    height: 40px;
+    width: 100%;
+    margin-top: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.tag1 {
+    color: black;
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: bolder;
+}
+
+.tag2 {
+    color: black;
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+
+.tag3 {
+    color: black;
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+
+.tag4 {
+    color: black;
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+
+.tag5 {
+    color: black;
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+
+.tag6 {
+    color: black;
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+
+.tag1:hover,
+.tag2:hover,
+.tag3:hover,
+.tag4:hover,
+.tag5:hover,
+.tag6:hover {
+    color: white;
+}
+
+.tag7 {
+    color: black;
+    font-size: 10px;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    margin-top: 12px;
+    margin-left: 60px;
+}
+
+.tag7:hover {
+    color: rgb(75, 68, 68);
+}
+
+#i2 {
+    margin-top: 12px;
+    margin-left: 5px;
+    font-size: 13px;
+}
+
+.con2 {
+    background-color: rgb(8, 8, 8);
+    color: rgb(175, 130, 72);
+    text-align: center;
+    font-size: 8px;
+    font-family: 'Courier New', Courier, monospace;
+    ;
+}
+
+.con3 {
+    background-image: url(image/27a64673-02e0-4874-8a95-87d8a7c60ff0.jfif);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-top: 0px;
+    padding: 10px;
+    position: relative;
+}
+
+/* .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3); 
+} */
+
+
+.par1 {
+    color: white;
+    font-size: 60px;
+    text-align: center;
+    margin-top: 0px;
+    padding-top: 100px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    filter: brightness(10px);
+    margin-bottom: 0px;
+}
+
+.par1:hover {
+    text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.7);
+    font-size: 70px;
+}
+
+.par2 {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 0px;
+    font-family: "Boldonse", system-ui;
+    font-weight: 700;
+    font-style: normal;
+    padding: 0px;
+    margin: 0px;
+}
+
+.con4 {
+    background-image: url(image/img1.jfif);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-top: 0px;
+    display: block;
+}
+
+.con5 {
+    background-image: url(image/img2.jfif);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0px;
+    padding: 0px;
+}
+
+.con6 {
+    background-image: url(image/img3.jfif);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-top: 0px;
+}
+
+.con7 {
+    background-image: url(image/img4.jfif);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-top: 0px;
+
+}
+
+.par3 {
+    color: rgb(160, 123, 75);
+    font-size: 20px;
+    margin-top: 0px;
+    padding: 5px;
+    text-align: center;
+    padding-top: 40px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    word-spacing: 5px;
+    transition: 0.3s;
+}
+
+
+.par3:hover {
+    font-size: 25px;
+    text-shadow: 2px 2px 5px rgba(65, 40, 24, 0.7);
+}
+
+.btn2 {
+    background-color: rgb(160, 123, 75);
+    color: white;
+    border: none;
+    padding: 5px;
+    margin: 20px;
+    width: 80px;
+    font-size: 10px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+.btn2:hover {
+    background-color: rgb(36, 29, 19);
+    color: rgb(160, 123, 75);
+}
+
+.restaurant1 {
+    /* background-color: rgb(255, 255, 255); */
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+    margin-left: 30px;
+    display: inline-block;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.restaurant2 {
+    /* background-color: rgb(255, 255, 255); */
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+    margin-left: 50px;
+    display: inline-block;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.restaurant3 {
+    /* background-color: rgb(255, 255, 255); */
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+    margin-left: 50px;
+    display: inline-block;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.res1 {
+    color: rgb(160, 123, 75);
+    font-size: 20px;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    text-decoration: underline;
+}
+
+.rest1 {
+    color: rgb(160, 123, 75);
+    font-size: 15px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-size: larger;
+    font-style: normal;
+}
+
+.respar1 {
+    color: rgb(160, 123, 75);
+    font-size: 9px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    padding: 0px;
+}
+
+.heading1con5 {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 40px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-size: larger;
+    font-style: normal;
+    padding-top: 10px;
+}
+
+.par1con5 {
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+
+.form-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+
+.form {
+    width: 50%;
+}
+
+
+.image {
+    width: 50%;
+    text-align: right;
+}
+
+.img1 {
+    width: 400px;
+    height: 180px;
+}
+
+
+.inputfield {
+    display: block;
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+}
+
+.label {
+    color: white;
+    font-size: 12px;
+    margin-top: 10px;
+    display: block;
+}
+
+.field {
+    margin-top: 10px;
+}
+
+.con5btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: orange;
+    color: white;
+    cursor: pointer;
+    padding-left: 10px;
+    text-align: center;
+}
+
+.heading1con6 {
+    color: rgb(160, 123, 75);
+    font-size: 30px;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    padding-top: 40px;
+    margin: 0px;
+
+}
+
+.video {
+    width: 400px;
+    height: 200px;
+}
+
+.videocont {
+    display: block;
+    text-align: center;
+}
+
+q {
+    color: rgb(160, 123, 75);
+    font-size: 15px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+}
+
+.heading1con7 {
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    padding-top: 40px;
+    margin: 0px;
+    text-shadow: 2px 2px 5px rgba(65, 40, 24, 0.7)
+}
+
+.heading1con7:hover {
+    font-size: 30px;
+    text-shadow: 2px 2px 5px rgba(65, 40, 24, 0.7);
+}
+
+.imgcon7 {
+    width: 400px;
+    height: 200px;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+.imgcon7:hover {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+    box-shadow: 0 15px 35px rgba(209, 207, 207, 0.5);
+}
+
+.con5btn {
+    border-radius: none;
+    margin-left: 90px;
+    margin-top: 20px;
+    border: none;
+    background-color: rgb(66, 48, 23);
+    color: white;
+    font-size: 10px;
+    padding: 5px;
+}
+
+.q1 {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+.con8 {
+    background-color: rgb(56, 56, 56);
+    margin: 0px;
+    padding: 0px;
+}
+
+.heading1con8 {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    color: rgb(160, 123, 75);
+}
+
+.gallery {
+    padding: 20px;
+    background: #111;
+
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 750px;
+    height: 400px
+}
+
+.box {
+    overflow: hidden;
+    position: relative;
+}
+
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.box:hover img {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.con9 {
+
+    background-image: url(image/fire.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 800px;
+    height: 300px;
+}
+
+.heading1con9 {
+    color: rgb(160, 123, 75);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 0;
+    padding-top: 30px;
+}
+
+.con9input {
+    color: rgb(160, 123, 75);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    margin-top: 60px;
+    margin-left: 50px;
+    padding-top: 4px;
+    border: none;
+    background-color: rgb(95, 66, 25);
+    text-align: center;
+    padding-bottom: 4px;
+    width: 300px;
+}
+
+.con9input:hover {
+    background-color: black;
+    box-shadow:
+        3px 3px rgb(105, 83, 22),
+        -1em 0 0.4em rgb(80, 74, 21)
+}
+
+.box1con9 {
+    display: flex;
+    margin-left: 220px;
+}
+
+.box2con9 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+
+.par1con9 {
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.btncon9 {
+    border: none;
+    background-color: rgb(131, 101, 63);
+    margin-left: 300px;
+    width: 200px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    margin-top: 10px;
+    color: white;
+}
+
+.btncon9:hover {
+    background-color: rgb(41, 27, 8);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    color: white;
+    box-shadow:
+        3px 3px rgb(105, 83, 22),
+        -1em 0 0.4em rgb(80, 74, 21)
+}
+
+.contact {
+    background-color: #3f3e3e;
+
+
+}
+
+.contact-section {
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    letter-spacing: 5px;
+    font-size: 40px;
+}
+
+.sub {
+    color: #b8a46a;
+    font-size: 12px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.form {
+    width: 60%;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    flex: 1;
+    text-align: left;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 2px solid #b8a46a;
+    color: white;
+    outline: none;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+.full {
+    margin-bottom: 20px;
+}
+
+.btn10 {
+    background: #b8a46a;
+    color: white;
+    padding: 12px 40px;
+    border: none;
+    cursor: pointer;
+    float: right;
+}
+
+.btn10:hover {
+
+    background-color: rgb(41, 27, 8);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    color: white;
+    box-shadow:
+        3px 3px rgb(105, 83, 22),
+        -1em 0 0.4em rgb(80, 74, 21)
+}
+
+.location {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 10px;
+    color: white;
+    text-align: center;
+    color: rgb(126, 96, 57);
+    letter-spacing: normal;
+}
+
+.map {
+    margin-left: 250px;
+    margin-top: 20px;
+    width: 300px;
+    height: 200px;
+}
+
+.top {
+    display: block;
+    margin: 15px auto;
+    margin-bottom: 40px;
+    border: none;
+    background-color: #b8a46a;
+    color: white;
+}
+
+.top:hover {
+    background-color: #493d19;
+    color: white;
+    box-shadow: #b8a46a;
+}
+
+.back {
+
+    margin-left: 50px;
+}
+
+.submit {
+    background-color: #b8a46a;
+    border: none;
+    width: 200px;
+}
+
+.submit:hover {
+    background-color: #493d19;
+    box-shadow: #b8a46a;
+    color: white;
+}
+
+.line {
+    font-size: 10px;
+    letter-spacing: normal;
+    color: #b8a46a;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
